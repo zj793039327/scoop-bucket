@@ -1,21 +1,21 @@
 {
-    "version": "0.1.2",
-    "description": "Interactive terminal command launcher (SSH + commands)",
-    "homepage": "https://github.com/zj793039327/fastlogin",
-    "license": "MIT",
-    "architecture": {
-        "64bit": {
-            "url": "https://github.com/zj793039327/fastlogin/releases/download/v0.1.2/fastlogin_v0.1.2_windows_amd64.zip",
-            "hash": "60377cec5956103f558b39631d15aef11a59c54c6b6a89681030124f8289211e"
-        }
-    },
-    "bin": "fastlogin.exe",
-    "checkver": "github",
-    "autoupdate": {
-        "architecture": {
-            "64bit": {
-                "url": "https://github.com/zj793039327/fastlogin/releases/download/v$version/fastlogin_v$version_windows_amd64.zip"
-            }
-        }
+  "version": "0.1.3",
+  "description": "Interactive terminal command launcher (SSH + commands)",
+  "homepage": "https://github.com/zj793039327/fastlogin",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/zj793039327/fastlogin/releases/download/v0.1.3/fastlogin_v0.1.3_windows_amd64.zip",
+      "hash": "bc2b02ff36981bda2e63202dc43df0ef21954dac322fb1ba7294492d66497dd7"
     }
+  },
+  "bin": "fastlogin.exe",
+  "checkver": "github",
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/zj793039327/fastlogin/releases/download/v$version/fastlogin_v$version_windows_amd64.zip"
+      }
+    }
+  }
 }
